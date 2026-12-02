@@ -524,39 +524,6 @@
       },
       "order": 24.60437401962647
     },
-    "01c67a15-515b-4b58-a6e6-982384a20991": {
-      "id": "01c67a15-515b-4b58-a6e6-982384a20991",
-      "position": [
-        0,
-        0.016125869516954355,
-        0.6273197859597566
-      ],
-      "rotation": [
-        0.19080899537654505,
-        0,
-        0,
-        0.981627183447664
-      ],
-      "scale": [
-        0.2,
-        0.20000000000000004,
-        0.20000000000000004
-      ],
-      "geometry": null,
-      "material": null,
-      "parentId": "efacba88-fabc-4602-b068-c29a8810d228",
-      "components": {},
-      "gltfModel": {
-        "src": {
-          "type": "asset",
-          "asset": "assets/PATIO_DE_LEONES.glb"
-        },
-        "animationClip": "",
-        "loop": true
-      },
-      "name": "PATIO_DE_LEONES.glb",
-      "order": 1.5686383235078
-    },
     "cc5d83dd-125a-46da-9ddb-96e75ce159e4": {
       "id": "cc5d83dd-125a-46da-9ddb-96e75ce159e4",
       "position": [
