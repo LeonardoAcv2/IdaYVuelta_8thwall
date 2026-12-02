@@ -4,7 +4,9 @@ const onxrloaded = () => {
       require('../image-targets/BURGOS.json'),
       require('../image-targets/CORDOBA.json'),
       require('../image-targets/MADRID.json'),
-      require('../image-targets/TOLEDO.json')
+      require('../image-targets/TOLEDO.json'),
+      require('../image-targets/GRANADA.json'),
+      require('../image-targets/Estudio.json')
     ],
   })
 }

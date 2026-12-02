@@ -124,7 +124,7 @@
       "id": "7cf950a5-36f4-420d-807e-80c600db8353",
       "position": [
         0,
-        0.4534207467253691,
+        0.9534207467253678,
         0.14672530413706203
       ],
       "rotation": [
@@ -134,9 +134,9 @@
         1
       ],
       "scale": [
-        0.6000000000000001,
-        0.6000000319274892,
-        0.6000000319274892
+        1.4,
+        1.300000069176226,
+        1.300000069176226
       ],
       "geometry": {
         "type": "plane",
@@ -195,7 +195,7 @@
       "id": "a9535946-dd89-4af5-bbc3-4a9060f8619d",
       "position": [
         0,
-        0.4534207467253691,
+        0.953,
         0.14672530413706203
       ],
       "rotation": [
@@ -205,9 +205,9 @@
         1
       ],
       "scale": [
-        0.6000000000000001,
-        0.6000000319274892,
-        0.6000000319274892
+        1.4,
+        1.4000000744974748,
+        1.4000000744974748
       ],
       "geometry": {
         "type": "plane",
@@ -265,7 +265,7 @@
       "id": "1001a3a3-76e9-4df1-8969-4955b005402d",
       "position": [
         0,
-        0.4534207467253691,
+        0.953,
         0.14672530413706203
       ],
       "rotation": [
@@ -275,9 +275,9 @@
         1
       ],
       "scale": [
-        0.6000000000000001,
-        0.6000000319274892,
-        0.6000000319274892
+        1.3999999255025293,
+        1.4,
+        1.4
       ],
       "geometry": {
         "type": "plane",
@@ -335,7 +335,7 @@
       "id": "73d64ff2-f0a8-407e-ab77-5de384faa085",
       "position": [
         0,
-        0.9179403011085043,
+        0.953,
         0.14672530413706203
       ],
       "rotation": [
@@ -345,9 +345,9 @@
         1
       ],
       "scale": [
-        1.6,
-        1.6000000851399714,
-        1.6000000851399714
+        1.4,
+        1.400000074497475,
+        1.400000074497475
       ],
       "geometry": {
         "type": "plane",
@@ -372,8 +372,8 @@
         "loop": true
       }
     },
-    "fc92362d-fd2f-4a1f-89ca-5c1b74023421": {
-      "id": "fc92362d-fd2f-4a1f-89ca-5c1b74023421",
+    "c9285b52-f6dc-443c-873e-9f634c7df718": {
+      "id": "c9285b52-f6dc-443c-873e-9f634c7df718",
       "position": [
         0,
         0,
@@ -394,17 +394,17 @@
       "material": null,
       "parentId": "88453035-dc0f-486d-868a-8ff7c2fda864",
       "components": {
-        "1f5514ab-d040-4bf0-8bdf-e16b57ffcded": {
-          "id": "1f5514ab-d040-4bf0-8bdf-e16b57ffcded",
-          "name": "ui-slide-in",
+        "0a3c5039-6423-4e63-a4e2-f125febfd7d3": {
+          "id": "0a3c5039-6423-4e63-a4e2-f125febfd7d3",
+          "name": "CARTA_MADRID",
           "parameters": {}
         }
       },
-      "name": "CARTA_OBJ",
-      "order": 10.8260928880754
+      "name": "CARTA_MADRID",
+      "order": 18.62386369121318
     },
-    "7b0e4075-ac0f-4ad4-aedf-668920946bc5": {
-      "id": "7b0e4075-ac0f-4ad4-aedf-668920946bc5",
+    "6400a87e-f360-4907-ad34-65075984cc82": {
+      "id": "6400a87e-f360-4907-ad34-65075984cc82",
       "position": [
         0,
         0,
@@ -425,34 +425,231 @@
       "material": null,
       "parentId": "88453035-dc0f-486d-868a-8ff7c2fda864",
       "components": {
-        "5a1a2fda-58cc-4720-bedb-64aa17f131f9": {
-          "id": "5a1a2fda-58cc-4720-bedb-64aa17f131f9",
-          "name": "txt-slide-in",
-          "parameters": {
-            "textEntity": {
-              "type": "entity",
-              "id": "7b0e4075-ac0f-4ad4-aedf-668920946bc5"
-            }
-          }
+        "c32a3621-b4fa-4d65-bc70-5284bd2262a2": {
+          "id": "c32a3621-b4fa-4d65-bc70-5284bd2262a2",
+          "name": "CARTA_BURGOS",
+          "parameters": {}
         }
       },
-      "ui": {
-        "width": 188,
-        "height": 130,
-        "text": "“Toledo muy pintoresco, Córdoba algo triste.” “La Catedral de Córdoba sigue siendo mezquita entre sus pilastras de mármol verde y rosa en el patio de los naranjos se pasean como intrusos los frailes” ",
-        "color": "#141414",
-        "fontSize": 15,
-        "type": "3d",
-        "textAlign": "center",
-        "font": {
-          "type": "font",
-          "font": "Baskerville"
-        },
-        "verticalTextAlign": "start",
-        "stackingOrder": 0
+      "name": "CARTA_BURGOS",
+      "order": 19.803296552640713
+    },
+    "767b28d7-cad9-47d3-b1ce-021a00a4ff0d": {
+      "id": "767b28d7-cad9-47d3-b1ce-021a00a4ff0d",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "88453035-dc0f-486d-868a-8ff7c2fda864",
+      "components": {
+        "98032e1c-c228-48d5-84af-7a5e34a1dfe9": {
+          "id": "98032e1c-c228-48d5-84af-7a5e34a1dfe9",
+          "name": "CARTA_TOLEDO",
+          "parameters": {}
+        }
       },
-      "name": "TXT_CORDOBA",
-      "order": 14.885724956963736
+      "name": "CARTA_TOLEDO",
+      "order": 21.459698773809567
+    },
+    "44a89d4c-f3d2-4aea-afda-d480d4a08bbe": {
+      "id": "44a89d4c-f3d2-4aea-afda-d480d4a08bbe",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "88453035-dc0f-486d-868a-8ff7c2fda864",
+      "components": {
+        "62acd0f2-677f-41b3-a453-9f3ba4278682": {
+          "id": "62acd0f2-677f-41b3-a453-9f3ba4278682",
+          "name": "CARTA_CORDOBA",
+          "parameters": {}
+        }
+      },
+      "name": "CARTA_CORDOBA",
+      "order": 23.106691776181147
+    },
+    "efacba88-fabc-4602-b068-c29a8810d228": {
+      "id": "efacba88-fabc-4602-b068-c29a8810d228",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "88453035-dc0f-486d-868a-8ff7c2fda864",
+      "components": {},
+      "name": "GRANADA",
+      "imageTarget": {
+        "name": "GRANADA"
+      },
+      "order": 24.60437401962647
+    },
+    "01c67a15-515b-4b58-a6e6-982384a20991": {
+      "id": "01c67a15-515b-4b58-a6e6-982384a20991",
+      "position": [
+        0,
+        0.016125869516954355,
+        0.6273197859597566
+      ],
+      "rotation": [
+        0.19080899537654505,
+        0,
+        0,
+        0.981627183447664
+      ],
+      "scale": [
+        0.2,
+        0.20000000000000004,
+        0.20000000000000004
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "efacba88-fabc-4602-b068-c29a8810d228",
+      "components": {},
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/PATIO_DE_LEONES.glb"
+        },
+        "animationClip": "",
+        "loop": true
+      },
+      "name": "PATIO_DE_LEONES.glb",
+      "order": 1.5686383235078
+    },
+    "cc5d83dd-125a-46da-9ddb-96e75ce159e4": {
+      "id": "cc5d83dd-125a-46da-9ddb-96e75ce159e4",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        4.5,
+        4.5,
+        4.5
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "88453035-dc0f-486d-868a-8ff7c2fda864",
+      "components": {},
+      "name": "FABRES",
+      "imageTarget": {
+        "name": "Estudio"
+      },
+      "order": 27.242710702099284
+    },
+    "7f87fbff-5735-4204-b310-d7f0bfa619e9": {
+      "id": "7f87fbff-5735-4204-b310-d7f0bfa619e9",
+      "position": [
+        0,
+        -0.12952829779275157,
+        0.31666733510086037
+      ],
+      "rotation": [
+        0,
+        -0.35020738125946815,
+        0,
+        0.9366721892483973
+      ],
+      "scale": [
+        0.029999999999999985,
+        0.03,
+        0.029999999999999985
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "cc5d83dd-125a-46da-9ddb-96e75ce159e4",
+      "components": {},
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/FABRESblend_38848_autosave.glb"
+        },
+        "animationClip": "FABRES_PINTANDOAction",
+        "loop": true
+      },
+      "name": "FABRESblend_38848_autosave.glb",
+      "order": 3.6184394098906436
+    },
+    "6d060fc3-e93d-4d5a-8ea9-58519d8a3b0b": {
+      "id": "6d060fc3-e93d-4d5a-8ea9-58519d8a3b0b",
+      "position": [
+        0,
+        0.016,
+        0.627
+      ],
+      "rotation": [
+        0.1908089953765448,
+        0,
+        0,
+        0.981627183447664
+      ],
+      "scale": [
+        0.2,
+        0.2,
+        0.2
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "efacba88-fabc-4602-b068-c29a8810d228",
+      "components": {},
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/PATIO_DE_LEONES002.glb"
+        },
+        "animationClip": "",
+        "loop": true
+      },
+      "name": "PATIO_DE_LEONES002.glb",
+      "order": 3.405999148954504
     }
   },
   "spaces": {
